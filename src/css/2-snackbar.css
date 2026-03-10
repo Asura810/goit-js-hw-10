@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.form {
+  width: 360px;
+}
+
+.form label {
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+.form input[type='number'] {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #cfcfcf;
+  border-radius: 8px;
+  font-size: 18px;
+  margin-top: 6px;
+  margin-bottom: 24px;
+}
+
+fieldset {
+  width: 360px;
+  border: 2px solid #cfcfcf;
+  border-radius: 4px;
+  stroke-width: 1px;
+  stroke: #808080;
+  margin-bottom: 24px;
+}
+
+legend {
+  font-size: 20px;
+  padding: 0 10px;
+  text-align: left;
+}
+
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  margin-right: 48px;
+}
+
+input[type='radio'] {
+  width: 22px;
+  height: 22px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  font-size: 20px;
+  color: white;
+  background: linear-gradient(180deg, #5f7cf7, #4e6be6);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
